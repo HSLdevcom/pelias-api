@@ -14,7 +14,8 @@ function setup(prefix) {
     Joensuu: require('./config/joensuu_zone_areas_20250402.json'),
     Vaasa: require('./config/vaasa_zone_areas_20261013.json'),
     Kotka: require('./config/kotka_zone_areas_20250114.json'),
-    Mikkeli: require('./config/mikkeli_zone_areas_20260122.json')
+    Mikkeli: require('./config/mikkeli_zone_areas_20260122.json'),
+    Rovaniemi: require('./config/roi_zone_areas_20261203.json')
   };
 
   // precompute bounding boxes to optimize test speed
